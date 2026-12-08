@@ -1,0 +1,22 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Users/Daniel/Documents/Code/Mixed/QWAVE_SIM/src/cpp/libraries/build/cmake_install.cmake",
+		"C:/Users/Daniel/Documents/Code/Mixed/QWAVE_SIM/src/cpp/libraries/build/src/cmake_install.cmake",
+		"C:/Users/Daniel/Documents/Code/Mixed/QWAVE_SIM/src/cpp/libraries/build/src/h5cpp/cmake_install.cmake",
+		"C:/Users/Daniel/Documents/Code/Mixed/QWAVE_SIM/src/cpp/libraries/build/src/h5cpp/contrib/cmake_install.cmake",
+		"C:/Users/Daniel/Documents/Code/Mixed/QWAVE_SIM/src/cpp/libraries/build/src/h5cpp/contrib/stl/cmake_install.cmake",
+		"C:/Users/Daniel/Documents/Code/Mixed/QWAVE_SIM/src/cpp/libraries/build/src/h5cpp/contrib/nexus/cmake_install.cmake",
+		"C:/Users/Daniel/Documents/Code/Mixed/QWAVE_SIM/src/cpp/libraries/build/src/h5cpp/core/cmake_install.cmake",
+		"C:/Users/Daniel/Documents/Code/Mixed/QWAVE_SIM/src/cpp/libraries/build/src/h5cpp/attribute/cmake_install.cmake",
+		"C:/Users/Daniel/Documents/Code/Mixed/QWAVE_SIM/src/cpp/libraries/build/src/h5cpp/dataspace/cmake_install.cmake",
+		"C:/Users/Daniel/Documents/Code/Mixed/QWAVE_SIM/src/cpp/libraries/build/src/h5cpp/datatype/cmake_install.cmake",
+		"C:/Users/Daniel/Documents/Code/Mixed/QWAVE_SIM/src/cpp/libraries/build/src/h5cpp/error/cmake_install.cmake",
+		"C:/Users/Daniel/Documents/Code/Mixed/QWAVE_SIM/src/cpp/libraries/build/src/h5cpp/file/cmake_install.cmake",
+		"C:/Users/Daniel/Documents/Code/Mixed/QWAVE_SIM/src/cpp/libraries/build/src/h5cpp/filter/cmake_install.cmake",
+		"C:/Users/Daniel/Documents/Code/Mixed/QWAVE_SIM/src/cpp/libraries/build/src/h5cpp/node/cmake_install.cmake",
+		"C:/Users/Daniel/Documents/Code/Mixed/QWAVE_SIM/src/cpp/libraries/build/src/h5cpp/property/cmake_install.cmake",
+		"C:/Users/Daniel/Documents/Code/Mixed/QWAVE_SIM/src/cpp/libraries/build/src/h5cpp/utilities/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

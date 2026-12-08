@@ -1,0 +1,1 @@
+ src/cpp/libraries/h5cpp/lib/libh5cpp.a C:/msys64/ucrt64/lib/libhdf5.dll.a C:/msys64/ucrt64/lib/libhdf5_hl.dll.a C:/msys64/ucrt64/lib/libz.dll.a C:/msys64/ucrt64/lib/libsz.dll.a -lhdf5 -lhdf5_hl -lhdf5 -lhdf5_hl -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32 

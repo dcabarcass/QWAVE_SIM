@@ -1,0 +1,6 @@
+Name: H5CPP
+Description: C++ wrapper for the HDF5 C-API
+Version: 0.8
+Requires:
+Cflags: -IC:/Program Files (x86)/QWAVE_SIM/include  -IC:/msys64/ucrt64/include
+Libs: -LC:/Program Files (x86)/QWAVE_SIM/lib -lh5cpp  -LC:/msys64/ucrt64/lib -l$<LINK_ONLY:hdf5::hdf5_hl> -l$<LINK_ONLY:Threads::Threads> -l$<LINK_ONLY:ZLIB::ZLIB> -l$<LINK_ONLY:SZIP::SZIP> -lhdf5 -lhdf5_hl
